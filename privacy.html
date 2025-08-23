@@ -7,21 +7,28 @@
     <title>Datenschutzerklärung - BestellDirekt</title>
     <meta name="description"
         content="Unsere Datenschutzerklärung informiert Sie über die Erhebung, Verarbeitung und Nutzung Ihrer personenbezogenen Daten bei BestellDirekt.">
+    
+    <!-- Fonts preload -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+
     <link rel="stylesheet" href="assets/css/style.css">
 
+    <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="manifest" href="assets/icons/site.webmanifest">
     <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
 
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
-        rel="stylesheet">
 </head>
 
 <body>
@@ -30,7 +37,7 @@
         <div class="container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst">
+                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst" loading="lazy">
                 </a>
             </div>
             <nav id="main-nav" class="nav">
@@ -42,7 +49,7 @@
                     <li class="active"><a href="b2b-partners.html" class="btn btn-primary">Partner werden</a></li>
                 </ul>
             </nav>
-            <button id="hamburger-menu" class="hamburger">
+            <button id="hamburger-menu" class="hamburger" aria-label="Menü öffnen">
                 <span class="bar"></span><span class="bar"></span><span class="bar"></span>
             </button>
         </div>
@@ -64,8 +71,8 @@
                         Inhaber: Mehdi Oublal<br>
                         Platanenallee 12<br>
                         87719 Mindelheim<br>
-                        E-Mail: <a href="mailto:kontakt@bestelldirekt24.de">kontakt@bestelldirekt24.de</a><br>
-                        Website: <a href="https://www.bestelldirekt24.de">www.bestelldirekt24.de</a>
+                        E-Mail: <a href="mailto:kontakt@bestelldirekt.com">kontakt@bestelldirekt.com</a><br>
+                        Website: <a href="https://www.bestelldirekt.de">www.bestelldirekt.de</a>
                     </p>
                 </div>
 
@@ -156,7 +163,6 @@
                     <p><em>Hinweis: Diese Erklärung ersetzt keine Rechtsberatung. Für rechtssichere Inhalte empfehlen
                             wir die Prüfung durch eine Datenschutzkanzlei.</em></p>
                 </div>
-
             </div>
         </section>
     </main>
@@ -167,8 +173,7 @@
                 <a href="index.html" class="footer-logo">
                     <img src="assets/images/logo.png" alt="BestellDirekt Logo" loading="lazy">
                 </a>
-                <p>Dein schneller und zuverlässiger Lieferservice in Mindelheim. Einfach per WhatsApp bestellen und
-                    direkt genießen!</p>
+                <p>Dein schneller und zuverlässiger Lieferservice in Mindelheim. Einfach per WhatsApp bestellen und direkt genießen!</p>
                 <div class="footer-socials">
                     <a href="https://www.instagram.com/bestelldirekt/" target="_blank" rel="noopener noreferrer"
                         aria-label="Instagram von BestellDirekt">
@@ -215,7 +220,7 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js" defer></script>
 </body>
 
 </html>
