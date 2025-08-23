@@ -4,8 +4,11 @@
 :root {
     --primary-color: #FF7A00;
     --accent-color: #333;
+
     --text-color: #1a1a1a;
+
     --subtle-text: #4a4a4a;
+
     --bg-light: #f5f5f5;
     --white: #fff;
     --border-color: #e0e0e0;
@@ -1071,7 +1074,7 @@ a:hover {
     .contact-form-container {
         margin-left: 0;
     }
-    
+
     .page-section .container {
         padding: 30px;
     }
@@ -1088,6 +1091,31 @@ a:hover {
 
     .content-block h2 {
         font-size: 1.5rem;
+    }
+
+    /* B2B Page Specific Fixes */
+    .b2b-hero-section {
+        height: auto;
+        padding: 120px 24px;
+    }
+
+    .b2b-hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* --- Responsive Fixes for FAQ Page --- */
+@media (max-width: 576px) {
+    .accordion-header h3 {
+        font-size: 1.2rem;
+        /* Etwas größere Schrift für Standard-Mobile */
+    }
+}
+
+@media (max-width: 400px) {
+    .accordion-header h3 {
+        font-size: 1rem;
+        /* Noch kleinere Schrift für sehr kleine Bildschirme */
     }
 }
 
