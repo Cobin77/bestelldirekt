@@ -7,7 +7,6 @@
     <title>Kurierdienst & Logistiklösungen für Geschäftskunden | BestellDirekt</title>
     <meta name="description"
         content="BestellDirekt – Ihr zuverlässiger Kurierdienst in Mindelheim für Geschäftskunden. Profitieren Sie von Same-Day-Delivery, flexiblen Logistiklösungen und regionaler Zustellung. Jetzt Partner werden!">
-
     <meta name="keywords"
         content="Kurierdienst Mindelheim, Logistiklösungen, Same-Day-Delivery, Geschäftskunden, Kurier Partner, BestellDirekt">
     <meta property="og:title" content="Kurierdienst & Logistiklösungen für Geschäftskunden | BestellDirekt">
@@ -15,23 +14,20 @@
         content="BestellDirekt ist Ihr starker Partner für Kurier- und Logistiklösungen. Schnell, zuverlässig und regional – jetzt Partner werden.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.bestelldirekt.de/b2b-partners.html">
-    <meta property="og:image" content="https://www.bestelldirekt.de/assets/images/b2b-logistics.webp">
+    <meta property="og:image" content="https://www.bestelldirekt.de/assets/images/b2b-logistics.avif">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css" media="all">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    </noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="manifest" href="assets/icons/site.webmanifest" crossorigin="use-credentials">
     <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <style>
         /* Einheitliche Icon-Farbe & Style */
@@ -60,7 +56,7 @@
         <div class="container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst Mindelheim">
+                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst Mindelheim" loading="lazy">
                 </a>
             </div>
             <nav id="main-nav" class="nav">
@@ -138,9 +134,12 @@
                         </ul>
                     </div>
                     <div class="image-container">
-                        <img src="assets/images/b2b-logistics.webp"
-                            alt="Kurierdienst BestellDirekt liefert Logistiklösungen für Geschäftskunden"
-                            class="responsive-image">
+                        <picture>
+                            <source srcset="assets/images/b2b-logistics.avif" type="image/avif">
+                            <img src="assets/images/b2b-logistics.webp"
+                                alt="Kurierdienst BestellDirekt liefert Logistiklösungen für Geschäftskunden"
+                                class="responsive-image" loading="lazy">
+                        </picture>
                     </div>
                 </div>
             </div>
@@ -238,7 +237,7 @@
         </div>
     </footer>
     
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js" defer></script>
 </body>
 
 </html>
