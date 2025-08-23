@@ -10,19 +10,38 @@
     <meta name="keywords"
         content="BestellDirekt, Lieferdienst Mindelheim, Getränkelieferung Mindelheim, Kurierdienst Mindelheim, Essen bestellen Mindelheim, Lieferservice, Snacks bestellen, WhatsApp-Bestellung, regional, lokal, B2B-Partnerschaft">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- OpenGraph / Social Media -->
+    <meta property="og:title" content="BestellDirekt – Lieferdienst & Kurier in Mindelheim">
+    <meta property="og:description"
+        content="Essen, Getränke & Einkäufe bequem per WhatsApp bestellen – schnell, fair & zuverlässig geliefert.">
+    <meta property="og:image" content="assets/images/hero-bg.webp">
+    <meta property="og:url" content="https://bestelldirekt24.de/">
+    <meta property="og:type" content="website">
 
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BestellDirekt – Lieferdienst & Kurier in Mindelheim">
+    <meta name="twitter:description"
+        content="Essen, Getränke & Einkäufe bequem per WhatsApp bestellen – schnell, fair & zuverlässig geliefert.">
+    <meta name="twitter:image" content="assets/images/hero-bg.webp">
+
+    <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="manifest" href="assets/icons/site.webmanifest">
     <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
-        rel="stylesheet">
+    <!-- Fonts preloaded -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    </noscript>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -33,7 +52,7 @@
         <div class="container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="assets/images/logo.png" alt="BestellDirekt Logo – Lieferdienst & Kurierdienst Mindelheim">
+                    <img src="assets/images/logo.png" alt="BestellDirekt Logo – Lieferdienst & Kurierdienst Mindelheim" loading="lazy">
                 </a>
             </div>
             <nav id="main-nav" class="nav">
@@ -45,13 +64,14 @@
                     <li class="active"><a href="b2b-partners.html" class="btn btn-primary">Partner werden</a></li>
                 </ul>
             </nav>
-            <button id="hamburger-menu" class="hamburger">
+            <button id="hamburger-menu" class="hamburger" aria-label="Menü öffnen">
                 <span class="bar"></span><span class="bar"></span><span class="bar"></span>
             </button>
         </div>
     </header>
 
     <main>
+        <!-- Hero Section -->
         <section class="hero-section"
             style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/images/hero-bg.webp') center/cover no-repeat;">
             <div class="hero-content" id="hero-content">
@@ -63,6 +83,7 @@
             </div>
         </section>
 
+        <!-- How It Works -->
         <section class="how-it-works section-padding">
             <div class="container animate-on-scroll">
                 <h2 class="text-center">So funktioniert's</h2>
@@ -86,6 +107,7 @@
             </div>
         </section>
 
+        <!-- Values Section -->
         <section class="values-section bg-light section-padding">
             <div class="container animate-on-scroll">
                 <h2 class="text-center">Warum BestellDirekt Mindelheim?</h2>
@@ -126,6 +148,7 @@
             </div>
         </section>
 
+        <!-- B2B Section -->
         <section class="b2b-section section-padding" id="b2b-partner">
             <div class="container animate-on-scroll">
                 <h2 class="text-center">Für Unternehmen: Liefer- & Kurierdienst in Mindelheim</h2>
@@ -146,7 +169,8 @@
                         <p>🥨 Einfacher Zugang: Kunden bestellen bequem per WhatsApp – ohne Hürden, direkt und unkompliziert.</p>
                     </div>
                     <div class="image-container animate-on-scroll">
-                        <img src="assets/images/b2b-hero.webp" alt="BestellDirekt B2B Partner Mindelheim" class="responsive-image">
+                        <img src="assets/images/b2b-hero.webp" alt="BestellDirekt B2B Partner Mindelheim"
+                            class="responsive-image" loading="lazy">
                     </div>
                 </div>
 
@@ -175,6 +199,7 @@
             </div>
         </section>
 
+        <!-- About & Contact -->
         <section class="about-contact-section bg-light section-padding" id="contact">
             <div class="container animate-on-scroll">
                 <h2 class="text-center">Über BestellDirekt & Kontakt</h2>
@@ -211,7 +236,7 @@
             </div>
         </section>
 
-
+        <!-- Footer -->
         <footer class="footer">
             <div class="container footer-grid">
                 <div class="footer-brand">
@@ -265,7 +290,7 @@
             </div>
         </footer>
 
-        <script src="assets/js/script.js"></script>
+        <script src="assets/js/script.js" defer></script>
 </body>
 
 </html>
