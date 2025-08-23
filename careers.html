@@ -19,9 +19,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    </noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+        crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
 </head>
 
 <body>
@@ -29,7 +35,7 @@
         <div class="container">
             <div class="logo">
                 <a href="index.html">
-                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst Mindelheim">
+                    <img src="assets/images/logo.png" alt="BestellDirekt Logo Kurierdienst Mindelheim" loading="lazy">
                 </a>
             </div>
             <nav id="main-nav" class="nav">
@@ -110,7 +116,7 @@
                     <div class="form-group">
                         <div class="file-upload">
                             <label for="resume-upload">Lebenslauf hochladen (PDF, max. 5MB)</label>
-                            <input type="file" id="resume-upload" name="resume" accept=".pdf">
+                            <input type="file" id="resume-upload" name="resume" accept=".pdf" loading="lazy">
                             <p id="file-name-display" class="file-name-display"></p>
                         </div>
                     </div>
@@ -129,15 +135,12 @@
                 <a href="index.html" class="footer-logo">
                     <img src="assets/images/logo.png" alt="Bestelldirekt Lieferservice Mindelheim" loading="lazy">
                 </a>
-                <p>Dein schneller und zuverlässiger Lieferservice in Mindelheim. Einfach per WhatsApp bestellen und
-                    direkt genießen!</p>
+                <p>Dein schneller und zuverlässiger Lieferservice in Mindelheim. Einfach per WhatsApp bestellen und direkt genießen!</p>
                 <div class="footer-socials">
-                    <a href="https://www.instagram.com/bestelldirekt/" target="_blank" rel="noopener noreferrer"
-                        aria-label="Instagram von BestellDirekt">
+                    <a href="https://www.instagram.com/bestelldirekt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram von BestellDirekt">
                         <i class="fab fa-instagram"></i>
                     </a>
-                    <a href="https://wa.me/4915510171103" target="_blank" rel="noopener noreferrer"
-                        aria-label="WhatsApp Kontakt von BestellDirekt">
+                    <a href="https://wa.me/4915510171103" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Kontakt von BestellDirekt">
                         <i class="fab fa-whatsapp"></i>
                     </a>
                 </div>
@@ -177,7 +180,7 @@
         </div>
     </footer>
 
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js" defer></script>
 </body>
 
 </html>
